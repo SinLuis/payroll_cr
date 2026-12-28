@@ -1,0 +1,10 @@
+{
+  "cell_periode": "A2",
+  "start_col_tanggal": "X",
+  "stop_row_cuti": 4,
+  "stop_keyword": "cuti",
+  "start_data_row": 8,
+  "col_filter_tidak_kosong": "A",
+  "col_employee_id": "D",
+  "nilai_non_angka": 100
+}
